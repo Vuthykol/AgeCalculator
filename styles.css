@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    background-color: #824f7a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #c9004a;
+    background: radial-gradient(circle,rgba(201, 0, 74, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    width: 600px;
+    height: 400px;
+    justify-content: center;
+    border: 2px solid #ccc;
+    border-radius: 60px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+      padding: 20px;
+    height: auto; /* Allow it to grow */
+    min-height: 450px;
+    max-width: 90%; /* Responsive */
+
+}
+h1{
+    color: #100e0e;
+    margin-bottom: 30px;
+}
+p{
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+button:hover{
+    background-color: #45a049;
+}
+h2{
+    margin-top: 20px;
+    color: #d9ff51;
+}
+#ageDisplay{
+    font-weight: bold;
+    color: #fefefe;
+    font-size: 18px;
+    margin-top: 2px;
+    border: 4px solid #ccc;
+    padding: 10px;
+}   
+input[type="date"]{
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 300px;
+    margin-bottom: 10px;
+}
+input[type="text"]{
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 300px;
+    margin-bottom: 10px;
+}
+
+
+
+/* Style the List */
+#result {
+    list-style: none;
+    width: 100%;
+    margin-top: 15px;
+    max-height: 200px; /* Add a scrollbar if list is long */
+    overflow-y: auto;
+    padding: 10px;
+}
+
+/* Style each list item as a card */
+#result li {
+    background: rgba(255, 255, 255, 0.2);
+    margin-bottom: 8px;
+    padding: 10px 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-size: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(5px);
+}
+
+#result li strong {
+    color: #d84747;
+    font-size: 16px;
+}
+
+#result li mark {
+    background-color: #4CAF50;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 5px;
+}
+
+/* Custom Scrollbar for the list */
+#result::-webkit-scrollbar {
+    width: 5px;
+}
+#result::-webkit-scrollbar-thumb {
+    background: #d9ff51;
+    border-radius: 10px;
+}
